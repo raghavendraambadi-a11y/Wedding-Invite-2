@@ -31,35 +31,59 @@
   .splash-stack .event-meta p{margin:0}
   .splash-stack .swipe-wrap{width:100%;display:flex;justify-content:center}
   .splash-stack .swipe-track{flex:0 1 340px}
-  .dh-weds-wrap{margin-block:10px!important}
+  .splash-stack .splash-invite{text-wrap:balance}
+  @media (max-height:700px){
+    .splash-stack{padding-top:48px;padding-bottom:12px}
+    .splash-stack .splash-title-logo{width:21vh}
+    .splash-stack .splash-invite{font-size:11px;line-height:1.45;margin-top:0!important}
+    .splash-stack .splash-weds{font-size:20px}
+  }
 
-  .journey-card{position:relative;z-index:2;margin:-48px 20px 28px;padding:28px 20px;border-radius:28px;color:#fff;text-align:left;
-    background:linear-gradient(150deg,#a4238c,#780269 55%,#47013e);box-shadow:0 18px 40px rgba(120,2,105,.28)}
-  .journey-eyebrow{margin:0;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
-  .journey-title{margin:4px 0 20px;font:400 34px/1.15 'Comforter',cursive;color:#fff}
-  .journey-event{display:flex;gap:14px;padding:16px;border-radius:18px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2)}
-  .journey-event+.journey-event{margin-top:12px}
-  .journey-date{flex:0 0 54px;height:62px;border-radius:14px;background:#fff;color:#780269;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
-  .journey-date strong{font-size:24px}.journey-date span{font-size:11px;text-transform:uppercase}
-  .journey-info h3{margin:0 0 4px;font-size:16px;color:#fff}
-  .journey-info p{margin:0;font-size:12px;line-height:1.6;opacity:.85}
-  .journey-info a{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:#fff;text-underline-offset:3px}
+  /* 2nd page names: stacked and centred, so the spacing is even */
+  .details-hero{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:34px 12px 40px}
+  .details-hero>.dh-groom,.details-hero>.dh-weds-wrap,.details-hero>.dh-bride,.details-hero>.dh-divider-row{position:relative;left:auto;top:auto;transform:none}
+  .details-hero>.dh-weds-wrap{height:auto;width:auto;margin:10px 0}
+  .dh-weds-bar{display:none}
+  .details-hero .dh-weds{display:block;background:#fa00a0;border-radius:6px;padding:0 20px;font-size:24px;line-height:1.35;transform:rotate(-8deg)}
+  .details-hero>.dh-divider-row{margin-top:14px}
+
+  .invite-card{position:relative;z-index:5;margin:0 4px;padding:30px 20px 24px;text-align:center;background:#fffdfb;border-radius:22px;
+    border:1px solid #c9a45c;box-shadow:0 0 0 5px #fffdfb,0 0 0 6px rgba(201,164,92,.45),0 18px 40px rgba(120,2,105,.16)}
+  .invite-card p{margin:0}
+  .invite-lead{font-family:var(--font-serif);font-style:italic;font-size:16px;color:var(--text-body)}
+  .invite-title{margin:8px 0 0;font-family:var(--font-astonia);font-weight:400;font-size:clamp(28px,8.4vw,34px);line-height:1.15;color:var(--primary)}
+  .invite-rule{display:flex;align-items:center;gap:10px;width:150px;margin:14px auto;color:#c9a45c;font-size:12px}
+  .invite-rule::before,.invite-rule::after{content:'';flex:1;height:1px;background:#c9a45c}
+  .invite-day{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--text-body)}
+  .invite-date{font-family:var(--font-serif);font-size:30px;line-height:1.3;color:var(--text-dark)}
+  .invite-time{font-size:13px;color:var(--primary)}
+  .invite-card .invite-venue{margin-top:16px;font-family:var(--font-serif);font-size:22px;color:var(--text-dark)}
+  .invite-place{font-size:12px;color:var(--text-body)}
+  .invite-btn{display:inline-block;margin-top:16px;padding:12px 30px;border-radius:99px;background:var(--primary);color:#fff;font-size:13px}
+  .invite-thali{margin-top:22px;padding-top:16px;border-top:1px dashed rgba(201,164,92,.7);font-size:12px;line-height:1.7;color:var(--text-body)}
+  .invite-thali strong{color:var(--primary);font-weight:600}
 
   .gallery-tile{display:flex;flex-direction:column;gap:6px;min-width:0;padding:12px!important;border:0;cursor:pointer;font:inherit;text-align:left;transition:transform .15s}
   .gallery-tile:active{transform:scale(.97)}
   .gallery-preview{display:block;width:100%;aspect-ratio:3/4;border-radius:12px;overflow:hidden}
   .gallery-preview img{width:100%;height:100%;object-fit:cover;object-position:top}
   .gallery-std{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#fff;background:linear-gradient(160deg,#f5a6dc,#780269)}
-  .gallery-std b{font-size:20px}.gallery-std em{font:400 24px 'Comforter',cursive}
+  .gallery-std{gap:10px}.gallery-std em{font:italic 400 18px var(--font-serif)}
+  div.gallery-tile{cursor:default}div.gallery-tile:active{transform:none}
   .gallery-label{font-size:13px;font-weight:500;color:#111}
   .gallery-hint{font-size:11px;color:#780269}
 
-  .viewer{position:fixed;inset:0;z-index:999;background:rgba(25,0,22,.94);overflow-y:auto;padding:64px 16px 32px;box-sizing:border-box}
+  .viewer{position:fixed;inset:0;z-index:999;background:rgba(25,0,22,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:64px 0 20px;color:#fff}
   .viewer[hidden]{display:none}
-  .viewer-close{position:fixed;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#780269;font-size:18px;cursor:pointer}
-  .viewer-body{max-width:420px;margin:auto;text-align:center;color:#fff}
-  .viewer-body img,.viewer-body video{display:block;width:100%;border-radius:14px;margin-bottom:14px}
-  .viewer-body a{display:inline-block;margin-bottom:20px;padding:12px 26px;border-radius:99px;background:#fff;color:#780269;text-decoration:none;font-weight:600}
+  .viewer-close{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;background:#fff;color:#780269;font-size:18px}
+  .viewer-tabs{display:flex;gap:8px}
+  .viewer-tabs button{padding:7px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:13px}
+  .viewer-tabs button.active{background:#fff;color:#780269}
+  .viewer-slides{display:flex;width:100%;max-width:420px;flex:1;min-height:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .slide{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:0 16px;min-height:0}
+  .slide img{max-width:100%;min-height:0;flex:0 1 auto;object-fit:contain;border-radius:12px}
+  .slide a{flex:0 0 auto;padding:12px 26px;border-radius:99px;background:#fff;color:#780269;font-weight:600;font-size:14px}
+  .viewer-hint{font-size:12px;opacity:.7}
 
   /* close the empty space above the footer */
   .page-details,.details-sheet{min-height:0!important;padding-bottom:0!important}
@@ -103,7 +127,7 @@
 
     <!-- Invite text — Figma y=268, Poppins 12px -->
     <p class="splash-invite splash-enter" style="--delay:0.4s">
-      We cordially invite You to honor us with Your presence at the blessed occasion of our wedding
+      We cordially invite You to honor us with Your presence at the blessed occasion of our wedding reception
     </p>
 
     <!-- Groom name — Figma y=314, Astonia Regular ~40px -->
@@ -152,8 +176,8 @@
 
     <!-- Date + venue — Figma y=646/666 -->
     <div class="event-meta splash-enter" style="--delay:1s">
-      <p class="event-date">Sunday, 31 Jan 2027</p>
-      <p class="event-venue">Guruvayoor Temple, Thrissur</p>
+      <p class="event-date">Reception · Sunday, 7 Feb 2027</p>
+      <p class="event-venue">Hendry's Event Centre, Alappuzha</p>
     </div>
 
     <!-- Swipe CTA -->
@@ -224,54 +248,19 @@
     <!-- Scrollable content card -->
     <div class="details-sheet">
 
-      <!-- ── Celebrations timeline ── -->
-      <div class="journey-card">
-        <p class="journey-eyebrow">See you there</p>
-        <h2 class="journey-title">Two days to celebrate</h2>
-
-        <div class="journey-event">
-          <div class="journey-date"><strong>31</strong><span>Jan</span></div>
-          <div class="journey-info">
-            <h3>Thaalikettu</h3>
-            <p>Sunday · 7:15 AM</p>
-            <p>Guruvayur Temple, Thrissur</p>
-            <a href="https://maps.app.goo.gl/JG6aV1dgqbqynfEH7" target="_blank" rel="noopener">Directions →</a>
-          </div>
-        </div>
-
-        <div class="journey-event">
-          <div class="journey-date"><strong>07</strong><span>Feb</span></div>
-          <div class="journey-info">
-            <h3>Wedding Reception</h3>
-            <p>Sunday · 5:00 PM – 9:30 PM</p>
-            <p>Hendry's Event Centre, Punnamada, Alappuzha</p>
-            <a href="https://maps.app.goo.gl/UFg7xbSPrKcG498A6" target="_blank" rel="noopener">Directions →</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ── Venue ── -->
-      <div class="card-section stagger-child">
-        <h2 class="section-heading">Venue</h2>
-        <div class="info-card venue-elegant">
-          <div class="venue-top">
-            <div class="venue-pin-circle">
-              <i data-lucide="map-pin" width="18" height="18"></i>
-            </div>
-            <div class="venue-text">
-              <h3 class="venue-name">Guruvayoor Temple</h3>
-              <p class="venue-addr">Guruvayoor, Thrissur · Kerala, India</p>
-            </div>
-          </div>
-          <div class="venue-sep"></div>
-          <div class="venue-time">
-            <i data-lucide="clock" width="14" height="14" style="color:#516271"></i>
-            <span>Thaalikettu 7:15 AM · Ceremonies until 11:30 AM<br>Sunday, 31 Jan 2027</span>
-          </div>
-          <a href="https://maps.app.goo.gl/JG6aV1dgqbqynfEH7" target="_blank" rel="noopener" class="directions-btn-full">
-            <i data-lucide="navigation" width="15" height="15"></i>
-            Get Directions
-          </a>
+      <!-- ── Reception invitation ── -->
+      <div class="invite-card">
+        <p class="invite-lead">We warmly invite you and your family to the</p>
+        <h2 class="invite-title">Wedding Reception</h2>
+        <div class="invite-rule"><span>✦</span></div>
+        <p class="invite-day">Sunday</p>
+        <p class="invite-date">7 February 2027</p>
+        <p class="invite-time">5:00 PM – 9:30 PM</p>
+        <p class="invite-venue">Hendry's Event Centre</p>
+        <p class="invite-place">Punnamada, Alappuzha</p>
+        <a class="invite-btn" href="https://maps.app.goo.gl/UFg7xbSPrKcG498A6" target="_blank" rel="noopener">Get Directions</a>
+        <div class="invite-thali">
+          <p><strong>Thaalikettu</strong> at Guruvayur Temple<br>Sunday, 31 January 2027 · 7:15 AM<br>followed by ceremonies until 11:30 AM</p>
         </div>
       </div>
 
@@ -292,20 +281,20 @@
 
         <div class="contact-grid">
           <div class="info-card contact-center">
-            <h3 class="contact-name">Raghav</h3>
-            <p class="contact-role">Brother</p>
-            <a href="tel:+919074673023" class="contact-phone">+91 9074 673 023</a>
-            <a href="tel:+919074673023" class="phone-btn outline" aria-label="Call Raghav">
+            <h3 class="contact-name">Sathi Rani</h3>
+            <p class="contact-role">Bride's Mother</p>
+            <a href="tel:+917902807292" class="contact-phone">+91 7902 807 292</a>
+            <a href="tel:+917902807292" class="phone-btn outline" aria-label="Call Sathi Rani">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
               </svg>
             </a>
           </div>
           <div class="info-card contact-center">
-            <h3 class="contact-name">Sathi Rani</h3>
-            <p class="contact-role">Bride's Mother</p>
-            <a href="tel:+917902807292" class="contact-phone">+91 7902 807 292</a>
-            <a href="tel:+917902807292" class="phone-btn outline" aria-label="Call Sathi Rani">
+            <h3 class="contact-name">Raghav</h3>
+            <p class="contact-role">Brother</p>
+            <a href="tel:+919074673023" class="contact-phone">+91 9074 673 023</a>
+            <a href="tel:+919074673023" class="phone-btn outline" aria-label="Call Raghav">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
               </svg>
@@ -316,7 +305,7 @@
 
       <!-- ── How to Reach ── -->
       <div class="card-section stagger-child">
-        <h2 class="section-heading">How to Reach</h2>
+        <h2 class="section-heading">How to Reach the Reception</h2>
         <div class="transport-accordion">
 
           <div class="accordion-item">
@@ -330,8 +319,8 @@
             <div class="accordion-body">
               <div class="accordion-inner">
                 <ul class="transport-list">
-                  <li>Nearest station: <span class="t-highlight">Guruvayoor Railway Station</span></li>
-                  <li>Distance: <span class="t-highlight">1.2 km · ~6 min drive</span></li>
+                  <li>Nearest station: <span class="t-highlight">Alappuzha Railway Station</span></li>
+                  <li>Distance: <span class="t-highlight">about 6.6 km from Punnamada</span></li>
                   <li>Recommended: App-based taxi or local auto-rickshaw</li>
                 </ul>
               </div>
@@ -349,8 +338,8 @@
             <div class="accordion-body">
               <div class="accordion-inner">
                 <ul class="transport-list">
-                  <li>Nearest bus stand: <span class="t-highlight">Guruvayoor Bus Stand</span></li>
-                  <li>Distance: <span class="t-highlight">1.5 km · ~7 min drive</span></li>
+                  <li>Nearest bus stand: <span class="t-highlight">Alappuzha KSRTC Bus Stand</span></li>
+                  <li>Distance: <span class="t-highlight">about 2.5 km from Punnamada</span></li>
                   <li>Recommended: App-based taxi or local auto-rickshaw</li>
                 </ul>
               </div>
@@ -360,20 +349,23 @@
         </div>
       </div>
 
-      <!-- ── Photo Gallery ── -->
+      <!-- ── Cards & Memories ── -->
       <div class="card-section stagger-child">
-        <h2 class="section-heading">Photo Gallery</h2>
+        <h2 class="section-heading">Cards &amp; Memories</h2>
         <div class="download-grid">
-          <button type="button" class="info-card gallery-tile" data-open="card">
-            <span class="gallery-preview"><img src="assets/wedding-card.jpg" alt="" /></span>
-            <span class="gallery-label">Wedding Card</span>
-            <span class="gallery-hint">Tap to view</span>
+          <button type="button" class="info-card gallery-tile" id="openCards">
+            <span class="gallery-preview"><img src="assets/wedding-card-english.png" alt="" /></span>
+            <span class="gallery-label">Wedding Cards</span>
+            <span class="gallery-hint">English &amp; Malayalam</span>
           </button>
-          <button type="button" class="info-card gallery-tile" data-open="std">
-            <span class="gallery-preview gallery-std"><b>31·01·27</b><em>Save the Date</em></span>
-            <span class="gallery-label">Save the Date Collection</span>
-            <span class="gallery-hint">Tap to view</span>
-          </button>
+          <div class="info-card gallery-tile">
+            <span class="gallery-preview gallery-std">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2v4c0 3 5 4 5 6s-5 3-5 6v4M17 2v4c0 3-5 4-5 6s5 3 5 6v4"/></svg>
+              <em>Coming soon</em>
+            </span>
+            <span class="gallery-label">Save the Date</span>
+            <span class="gallery-hint">Photos &amp; video</span>
+          </div>
         </div>
       </div>
 
@@ -385,10 +377,24 @@
     </div><!-- /details-sheet -->
   </section>
 
-  <!-- Full-screen viewer for the gallery tiles -->
-  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Gallery" hidden>
+  <!-- Full-screen, swipeable wedding cards -->
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Wedding cards" hidden>
     <button type="button" class="viewer-close" id="viewerClose" aria-label="Close">✕</button>
-    <div class="viewer-body" id="viewerBody"></div>
+    <div class="viewer-tabs">
+      <button type="button" class="active">English</button>
+      <button type="button">മലയാളം</button>
+    </div>
+    <div class="viewer-slides" id="viewerSlides">
+      <div class="slide">
+        <img src="assets/wedding-card-english.png" alt="Wedding card in English" />
+        <a href="assets/wedding-card-english.png" download="Malavika-Arun-Wedding-Card-English.png">Download English card</a>
+      </div>
+      <div class="slide">
+        <img src="assets/wedding-card-malayalam.png" alt="Wedding card in Malayalam" onerror="this.parentNode.innerHTML='<p>Malayalam card coming soon</p>'" />
+        <a href="assets/wedding-card-malayalam.png" download="Malavika-Arun-Wedding-Card-Malayalam.png">Download Malayalam card</a>
+      </div>
+    </div>
+    <p class="viewer-hint">Swipe to see the other language</p>
   </div>
 
   <!-- Background music — place the MP3 at wedding/audio/Mangalyam.mp3.mpeg -->
@@ -409,9 +415,9 @@
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <script src="js/wedding.js"></script>
   <script>
-  /* Countdown to the Thaalikettu: 31 Jan 2027, 7:15 AM India time */
+  /* Countdown to the reception: 7 Feb 2027, 5:00 PM India time */
   (function () {
-    var target = new Date('2027-01-31T07:15:00+05:30').getTime();
+    var target = new Date('2027-02-07T17:00:00+05:30').getTime();
     function set(id, n) { document.getElementById(id).textContent = String(n).padStart(2, '0'); }
     function tick() {
       var t = Math.max(0, Math.floor((target - Date.now()) / 1000));
@@ -424,26 +430,21 @@
     setInterval(tick, 1000);
   })();
 
-  /* Gallery viewer. To add Save the Date photos or video, put the files in assets/ and list them here. */
+  /* Wedding card viewer */
   (function () {
-    var saveTheDate = [];   // e.g. ['assets/std-1.jpg', 'assets/std-video.mp4']
     var viewer = document.getElementById('viewer');
-    var body = document.getElementById('viewerBody');
-    function item(src) {
-      var video = /\.(mp4|webm)$/i.test(src);
-      return (video ? '<video src="' + src + '" controls playsinline></video>' : '<img src="' + src + '" alt="">') +
-             '<a href="' + src + '" download>Download</a>';
-    }
-    function close() { viewer.hidden = true; body.innerHTML = ''; }
-    document.querySelectorAll('[data-open]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        body.innerHTML = b.dataset.open === 'card' ? item('assets/wedding-card.jpg')
-          : (saveTheDate.map(item).join('') || '<p>Save the Date photos are coming soon.</p>');
-        viewer.hidden = false;
-      });
+    var slides = document.getElementById('viewerSlides');
+    var tabs = viewer.querySelectorAll('.viewer-tabs button');
+    function mark(i) { tabs.forEach(function (t, n) { t.classList.toggle('active', n === i); }); }
+    document.getElementById('openCards').addEventListener('click', function () {
+      viewer.hidden = false; slides.scrollLeft = 0; mark(0);
     });
-    document.getElementById('viewerClose').addEventListener('click', close);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { slides.scrollTo({ left: i * slides.clientWidth, behavior: 'smooth' }); });
+    });
+    slides.addEventListener('scroll', function () { mark(Math.round(slides.scrollLeft / slides.clientWidth)); });
+    document.getElementById('viewerClose').addEventListener('click', function () { viewer.hidden = true; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') viewer.hidden = true; });
   })();
   </script>
 </body>
